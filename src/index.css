@@ -3,6 +3,14 @@
 @tailwindcss components;
 @tailwindcss utilities;
 
+@layer base {
+  body {
+    font-family: "Nunito Sans Variable", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+  }
+}
+
 @layer utilities {
   .flex-center {
     @apply flex items-center justify-center;
